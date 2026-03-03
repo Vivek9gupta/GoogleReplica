@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@layer components{
+    .div2h{
+        @apply mx-1 hover:underline hover:text-blue-500
+    }
+}
